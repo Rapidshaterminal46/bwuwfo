@@ -1,0 +1,470 @@
+{
+  "buildTag": "20261011",
+  "note": "Exact SHA-256-guarded deltas from each supported official build to the workspace patch. Every build uses the same code offsets; only RIP-relative bytes of the replaced instructions differ.",
+  "executables": {
+    "PokeAlliance_gl.exe": [
+      {
+        "size": 36151344,
+        "officialSha256": "84b453d5f612d72c19425b7071101f3af2665056de54999f2cc2a34a2a98c40d",
+        "patchedSha256": "015504c892f35f14b5dacce354c86c8601520f7fc6402c84ea0bbe9bb96da6ef",
+        "changedBytes": 79,
+        "patches": [
+          {
+            "offset": 5839191,
+            "expected": "0f86cf03",
+            "replacement": "e9d00300"
+          },
+          {
+            "offset": 5839196,
+            "expected": "00",
+            "replacement": "90"
+          },
+          {
+            "offset": 5878896,
+            "expected": "40534883ec50488b05c33fa8014833c44889442440488bd9488d4c2420e8fefdffff",
+            "replacement": "c641ff0148b84134b92fc9efc14948890148b877d582971a7679314889410848b888"
+          },
+          {
+            "offset": 5878931,
+            "expected": "48837c2430400f85b80000004533c94c8b5424384c8b5c24200f1f",
+            "replacement": "00d4456c24434889411048b8eb1b40732c60cd3e48894118b001c3"
+          },
+          {
+            "offset": 5898064,
+            "expected": "48895c",
+            "replacement": "b001c3"
+          },
+          {
+            "offset": 5898400,
+            "expected": "4c8bdc",
+            "replacement": "b001c3"
+          },
+          {
+            "offset": 5910989,
+            "expected": "488d150cf01e03",
+            "replacement": "e91c0300009090"
+          }
+        ],
+        "build": "20260926"
+      },
+      {
+        "build": "20260928",
+        "size": 36152360,
+        "officialSha256": "110b2324ef8fc3117a185bd77507dd547331ded6f1becdb9b64debc888b35e95",
+        "patchedSha256": "d62c5398d8f92aff0c41c23922eeea63cb6fa4b5e142355f74d6b2b627b56fd7",
+        "changedBytes": 78,
+        "patches": [
+          {
+            "offset": 5839191,
+            "expected": "0f86cf03",
+            "replacement": "e9d00300"
+          },
+          {
+            "offset": 5839196,
+            "expected": "00",
+            "replacement": "90"
+          },
+          {
+            "offset": 5878896,
+            "expected": "40534883ec50488b05c34fa8014833c44889442440488bd9488d4c2420e8fefdffff",
+            "replacement": "c641ff0148b84134b92fc9efc14948890148b877d582971a7679314889410848b888"
+          },
+          {
+            "offset": 5878931,
+            "expected": "48837c2430400f85b80000004533c94c8b5424384c8b5c24200f1f",
+            "replacement": "00d4456c24434889411048b8eb1b40732c60cd3e48894118b001c3"
+          },
+          {
+            "offset": 5898064,
+            "expected": "48895c",
+            "replacement": "b001c3"
+          },
+          {
+            "offset": 5898400,
+            "expected": "4c8bdc",
+            "replacement": "b001c3"
+          },
+          {
+            "offset": 5910989,
+            "expected": "488d154c001f03",
+            "replacement": "e91c0300009090"
+          }
+        ]
+      },
+      {
+        "build": "20261006",
+        "size": 36155952,
+        "officialSha256": "496384770d07baff99ce796158ebe267c1426b4f7f5a585be77640e012011309",
+        "patchedSha256": "500f996fd8300aab97b5b25f1ed96df9688f924d4baafae470d0ca59af294ca3",
+        "changedBytes": 79,
+        "patches": [
+          {
+            "offset": 5841383,
+            "expected": "0f86cf03",
+            "replacement": "e9d00300"
+          },
+          {
+            "offset": 5841388,
+            "expected": "00",
+            "replacement": "90"
+          },
+          {
+            "offset": 5881088,
+            "expected": "40534883ec50488b053357a8014833c44889442440488bd9488d4c2420e8fefdffff",
+            "replacement": "c641ff0148b84134b92fc9efc14948890148b877d582971a7679314889410848b888"
+          },
+          {
+            "offset": 5881123,
+            "expected": "48837c2430400f85b80000004533c94c8b5424384c8b5c24200f1f",
+            "replacement": "00d4456c24434889411048b8eb1b40732c60cd3e48894118b001c3"
+          },
+          {
+            "offset": 5900256,
+            "expected": "48895c",
+            "replacement": "b001c3"
+          },
+          {
+            "offset": 5900592,
+            "expected": "4c8bdc",
+            "replacement": "b001c3"
+          },
+          {
+            "offset": 5913181,
+            "expected": "488d15fc0b1f03",
+            "replacement": "e91c0300009090"
+          }
+        ]
+      },
+      {
+        "build": "20261007",
+        "size": 36157488,
+        "officialSha256": "5db2cf3f15ae5e92ea6843a8a80011723146068b409dda930387521d123f6e33",
+        "patchedSha256": "85856e9815a6b3e124b14e9d0c40c9583e826de72fcd1ae1ad3cb264df5cfab1",
+        "changedBytes": 79,
+        "patches": [
+          {
+            "offset": 5842039,
+            "expected": "0f86cf03",
+            "replacement": "e9d00300"
+          },
+          {
+            "offset": 5842044,
+            "expected": "00",
+            "replacement": "90"
+          },
+          {
+            "offset": 5881744,
+            "expected": "40534883ec50488b05a354a8014833c44889442440488bd9488d4c2420e8fefdffff",
+            "replacement": "c641ff0148b84134b92fc9efc14948890148b877d582971a7679314889410848b888"
+          },
+          {
+            "offset": 5881779,
+            "expected": "48837c2430400f85b80000004533c94c8b5424384c8b5c24200f1f",
+            "replacement": "00d4456c24434889411048b8eb1b40732c60cd3e48894118b001c3"
+          },
+          {
+            "offset": 5900912,
+            "expected": "48895c",
+            "replacement": "b001c3"
+          },
+          {
+            "offset": 5901248,
+            "expected": "4c8bdc",
+            "replacement": "b001c3"
+          },
+          {
+            "offset": 5913837,
+            "expected": "488d158c091f03",
+            "replacement": "e91c0300009090"
+          }
+        ]
+      },
+      {
+        "build": "20261011",
+        "size": 36290096,
+        "officialSha256": "a944aeb3d45964f44ea320bc99ec042fb11fc2fdb8de4b0afa233df915f440d0",
+        "patchedSha256": "8477a65626e20b2171975fb96d20b35cc77bfe44309a847f6cf04f02425b9f39",
+        "changedBytes": 88,
+        "patches": [
+          {
+            "offset": 5861319,
+            "expected": "0f86cf03",
+            "replacement": "e9d00300"
+          },
+          {
+            "offset": 5861324,
+            "expected": "00",
+            "replacement": "90"
+          },
+          {
+            "offset": 5900400,
+            "expected": "40534883ec50488b05c30baa014833c44889442440488bd9488d4c2420e8fefdffff",
+            "replacement": "c641ff0148b84134b92fc9efc14948890148b877d582971a7679314889410848b888"
+          },
+          {
+            "offset": 5900435,
+            "expected": "48837c2430400f85b80000004533c94c8b5424384c8b5c24200f1f",
+            "replacement": "00d4456c24434889411048b8eb1b40732c60cd3e48894118b001c3"
+          },
+          {
+            "offset": 5919568,
+            "expected": "48895c",
+            "replacement": "b001c3"
+          },
+          {
+            "offset": 5919904,
+            "expected": "4c8bdc",
+            "replacement": "b001c3"
+          },
+          {
+            "offset": 5932493,
+            "expected": "488d15dcc32003",
+            "replacement": "e91c0300009090"
+          },
+          {
+            "offset": 7725384,
+            "expected": "0f8586160000",
+            "replacement": "909090909090"
+          },
+          {
+            "offset": 8287424,
+            "expected": "48895c",
+            "replacement": "b001c3"
+          }
+        ]
+      }
+    ],
+    "PokeAlliance_dx.exe": [
+      {
+        "size": 35918384,
+        "officialSha256": "f13aff2f77239c5b5d3a614d9d55109d064a77c0aaf12ff41da067ba993fcd4f",
+        "patchedSha256": "2dfab35969d0b05e3fc6ac9c680a92ade599f4a87566fe5ee9ca1387dbd0f9e4",
+        "changedBytes": 79,
+        "patches": [
+          {
+            "offset": 5335559,
+            "expected": "0f86cf03",
+            "replacement": "e9d00300"
+          },
+          {
+            "offset": 5335564,
+            "expected": "00",
+            "replacement": "90"
+          },
+          {
+            "offset": 5358064,
+            "expected": "40534883ec50488b0543f2ac014833c44889442440488bd9488d4c2420e8fefdffff",
+            "replacement": "c641ff0148b84134b92fc9efc14948890148b877d582971a7679314889410848b888"
+          },
+          {
+            "offset": 5358099,
+            "expected": "48837c2430400f85b80000004533c94c8b5424384c8b5c24200f1f",
+            "replacement": "00d4456c24434889411048b8eb1b40732c60cd3e48894118b001c3"
+          },
+          {
+            "offset": 5377232,
+            "expected": "48895c",
+            "replacement": "b001c3"
+          },
+          {
+            "offset": 5377568,
+            "expected": "4c8bdc",
+            "replacement": "b001c3"
+          },
+          {
+            "offset": 5396253,
+            "expected": "488d15acef2203",
+            "replacement": "e91c0300009090"
+          }
+        ],
+        "build": "20260926"
+      },
+      {
+        "build": "20260928",
+        "size": 35919408,
+        "officialSha256": "8eee4b58ccec2781fc717992637b9d6f43a3e7bda78200e57c0c488c7225827a",
+        "patchedSha256": "b949b88ec95c49ccd5d0c9f88621b2b9eaa34b48dade2b867a9ac05af150c6b5",
+        "changedBytes": 79,
+        "patches": [
+          {
+            "offset": 5335559,
+            "expected": "0f86cf03",
+            "replacement": "e9d00300"
+          },
+          {
+            "offset": 5335564,
+            "expected": "00",
+            "replacement": "90"
+          },
+          {
+            "offset": 5358064,
+            "expected": "40534883ec50488b054302ad014833c44889442440488bd9488d4c2420e8fefdffff",
+            "replacement": "c641ff0148b84134b92fc9efc14948890148b877d582971a7679314889410848b888"
+          },
+          {
+            "offset": 5358099,
+            "expected": "48837c2430400f85b80000004533c94c8b5424384c8b5c24200f1f",
+            "replacement": "00d4456c24434889411048b8eb1b40732c60cd3e48894118b001c3"
+          },
+          {
+            "offset": 5377232,
+            "expected": "48895c",
+            "replacement": "b001c3"
+          },
+          {
+            "offset": 5377568,
+            "expected": "4c8bdc",
+            "replacement": "b001c3"
+          },
+          {
+            "offset": 5396253,
+            "expected": "488d15ccff2203",
+            "replacement": "e91c0300009090"
+          }
+        ]
+      },
+      {
+        "build": "20261006",
+        "size": 35922992,
+        "officialSha256": "a3ef28a614e31b1840f5a43e21c40ce8bf26fb159c735259482ce09daf42ac50",
+        "patchedSha256": "e1788b96268a8ad964a537a8469d1323dac4ff04d6b8c5cd343d2748f6d2e33f",
+        "changedBytes": 79,
+        "patches": [
+          {
+            "offset": 5336519,
+            "expected": "0f86cf03",
+            "replacement": "e9d00300"
+          },
+          {
+            "offset": 5336524,
+            "expected": "00",
+            "replacement": "90"
+          },
+          {
+            "offset": 5359024,
+            "expected": "40534883ec50488b0583feac014833c44889442440488bd9488d4c2420e8fefdffff",
+            "replacement": "c641ff0148b84134b92fc9efc14948890148b877d582971a7679314889410848b888"
+          },
+          {
+            "offset": 5359059,
+            "expected": "48837c2430400f85b80000004533c94c8b5424384c8b5c24200f1f",
+            "replacement": "00d4456c24434889411048b8eb1b40732c60cd3e48894118b001c3"
+          },
+          {
+            "offset": 5378192,
+            "expected": "48895c",
+            "replacement": "b001c3"
+          },
+          {
+            "offset": 5378528,
+            "expected": "4c8bdc",
+            "replacement": "b001c3"
+          },
+          {
+            "offset": 5397213,
+            "expected": "488d15cc002303",
+            "replacement": "e91c0300009090"
+          }
+        ]
+      },
+      {
+        "build": "20261007",
+        "size": 35924528,
+        "officialSha256": "2cf80e1164660f24e18799acec2ea3b5884b6238788621f53da0efc2d890e4d7",
+        "patchedSha256": "57b50f5f49768a855f957fd9040489304a80ef0a3fd57782afa4402cc46cca99",
+        "changedBytes": 79,
+        "patches": [
+          {
+            "offset": 5337175,
+            "expected": "0f86cf03",
+            "replacement": "e9d00300"
+          },
+          {
+            "offset": 5337180,
+            "expected": "00",
+            "replacement": "90"
+          },
+          {
+            "offset": 5359680,
+            "expected": "40534883ec50488b05f30bad014833c44889442440488bd9488d4c2420e8fefdffff",
+            "replacement": "c641ff0148b84134b92fc9efc14948890148b877d582971a7679314889410848b888"
+          },
+          {
+            "offset": 5359715,
+            "expected": "48837c2430400f85b80000004533c94c8b5424384c8b5c24200f1f",
+            "replacement": "00d4456c24434889411048b8eb1b40732c60cd3e48894118b001c3"
+          },
+          {
+            "offset": 5378848,
+            "expected": "48895c",
+            "replacement": "b001c3"
+          },
+          {
+            "offset": 5379184,
+            "expected": "4c8bdc",
+            "replacement": "b001c3"
+          },
+          {
+            "offset": 5397869,
+            "expected": "488d153c0e2303",
+            "replacement": "e91c0300009090"
+          }
+        ]
+      },
+      {
+        "build": "20261011",
+        "size": 36056624,
+        "officialSha256": "d3b6e4c130e9e7a01c030ca12f6de8a55384fa932f031a146335b74584e57426",
+        "patchedSha256": "664cde6c3a660b64f08e55c228d414cf33617f2dd91428e64fb2c33a91f4635a",
+        "changedBytes": 88,
+        "patches": [
+          {
+            "offset": 5357143,
+            "expected": "0f86cf03",
+            "replacement": "e9d00300"
+          },
+          {
+            "offset": 5357148,
+            "expected": "00",
+            "replacement": "90"
+          },
+          {
+            "offset": 5378144,
+            "expected": "40534883ec50488b05d3b3ae014833c44889442440488bd9488d4c2420e8fefdffff",
+            "replacement": "c641ff0148b84134b92fc9efc14948890148b877d582971a7679314889410848b888"
+          },
+          {
+            "offset": 5378179,
+            "expected": "48837c2430400f85b80000004533c94c8b5424384c8b5c24200f1f",
+            "replacement": "00d4456c24434889411048b8eb1b40732c60cd3e48894118b001c3"
+          },
+          {
+            "offset": 5397312,
+            "expected": "48895c",
+            "replacement": "b001c3"
+          },
+          {
+            "offset": 5397648,
+            "expected": "4c8bdc",
+            "replacement": "b001c3"
+          },
+          {
+            "offset": 5417213,
+            "expected": "488d158cb52403",
+            "replacement": "e91c0300009090"
+          },
+          {
+            "offset": 7688200,
+            "expected": "0f8586160000",
+            "replacement": "909090909090"
+          },
+          {
+            "offset": 8267056,
+            "expected": "48895c",
+            "replacement": "b001c3"
+          }
+        ]
+      }
+    ]
+  }
+}
